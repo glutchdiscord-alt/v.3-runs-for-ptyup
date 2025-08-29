@@ -1,0 +1,27 @@
+{
+  "name": "discord-lfg-bot",
+  "version": "1.0.0",
+  "description": "Premium Discord LFG Bot for gaming communities",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "db:push": "drizzle-kit push",
+    "build": "echo 'No build step required'",
+    "test": "echo 'No tests configured'"
+  },
+  "keywords": ["discord", "bot", "lfg", "gaming"],
+  "author": "LFG Bot Developer",
+  "license": "MIT",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.1",
+    "discord.js": "^14.22.1",
+    "drizzle-kit": "^0.18.1",
+    "drizzle-orm": "^0.44.5",
+    "node-cron": "^4.2.1",
+    "ws": "^8.18.3"
+  }
+}
